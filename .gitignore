@@ -15,4 +15,4 @@ CMakeUserPresets.json
 **/*.a
 **/*.so
 **/*.
-
+build/bin/main
