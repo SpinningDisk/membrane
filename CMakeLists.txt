@@ -26,3 +26,4 @@ find_package(SQLite3 3.54.1)
 
 add_executable(main src/main)
 target_link_libraries(main PRIVATE SQLite3::SQLite3)
+target_link_libraries(main PRIVATE readline)
