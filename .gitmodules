@@ -1,0 +1,3 @@
+[submodule "deps/readline"]
+	path = deps/readline
+	url = https://git.savannah.gnu.org/git/readline.git
